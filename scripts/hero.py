@@ -284,8 +284,8 @@ def build():
         f'<animate attributeName="opacity" values="1;.35;1" dur="2s" repeatCount="indefinite"/></circle>'
         f'<circle cx="6" cy="0" r="5" fill="none" stroke="{GREEN}"><animate attributeName="r" values="5;13" dur="2s" repeatCount="indefinite"/>'
         f'<animate attributeName="opacity" values=".8;0" dur="2s" repeatCount="indefinite"/></circle>'
-        f'<text x="22" y="5" font-family="{MONO}" font-size="15" fill="{MUTED}">now building <tspan fill="{TEXT}">Reel Studio</tspan> '
-        f'<tspan fill="{DIM}">—</tspan> brief → finished reel</text></g>')
+        f'<text x="22" y="5" font-family="{MONO}" font-size="15" fill="{MUTED}">now building <tspan fill="{TEXT}">Arogya AI Pulse</tspan> '
+        f'<tspan fill="{DIM}">—</tspan> ABDM integration for hospitals</text></g>')
 
     # corner label
     out.append(f'<text x="{W-24}" y="{H-18}" text-anchor="end" font-family="{MONO}" font-size="13" fill="{DIM}">agent-network.svg · 58 nodes · rendered in pure SVG</text>')

@@ -4,18 +4,18 @@ import textwrap
 from common import *
 
 CARDS = [
-    ("reel-studio", "Reel Studio", "Brief in, finished 9:16 explainer reel out — researched, scripted, voiced and hand-drawn in SVG.",
-     ["Claude Code plugin", "GSAP", "three.js", "MIT"], PINK, "▶", "open source · v0.1"),
+    ("work-graph-skill", "Work Graph", "Self-updating Markdown memory graph of everything you build with Claude, refreshed nightly.",
+     ["Claude skill", "Knowledge graph", "MIT"], CYAN, "◎", "open source"),
+    ("itm-hms-demo", "ITM Hospital HMS", "Hospital management system in production at I.T. Memorial Hospital, Muzaffarpur.",
+     ["React", "FastAPI", "Azure"], GREEN, "✚", "health · live"),
+    ("arogya-rx-demo", "Arogya Rx", "30-second bilingual prescriptions on the doctor's own letterhead, live in a Bihar clinic.",
+     ["Hindi + English", "Voice-to-Rx", "React"], AMBER, "℞", "health · live"),
+    ("interior-walkthrough-skill", "Interior Walkthrough", "Phone video of a bare flat in, furnished room-by-room interior design pack out.",
+     ["Claude skill", "Gen images", "Video"], PINK, "⌂", "open source"),
     ("multimodal_crag", "Multimodal CRAG", "Full-stack multimodal Corrective RAG pipeline that reasons over PDFs, images and text.",
-     ["Corrective RAG", "Multimodal", "Python"], CYAN, "◫", "rag"),
+     ["Corrective RAG", "Multimodal", "Python"], VIOLET, "◫", "rag"),
     ("multi_agentic_chatbot_cRAG", "Multi-agent cRAG Chatbot", "LangGraph-orchestrated multi-agent assistant with corrective retrieval-augmented generation.",
-     ["LangGraph", "Agents", "CRAG"], VIOLET, "⬡", "agents"),
-    ("Leadership-Insight-Agent", "Leadership Insight Agent", "RAG-powered conversational agent for analysing Apple's corporate strategy.",
-     ["RAG", "LLM", "Strategy"], AMBER, "▲", "rag"),
-    ("medguardian", "MedGuardian", "Real-time emergency response platform and safety ecosystem for physicians in India.",
-     ["HealthTech", "Real-time", "India"], GREEN, "✚", "health"),
-    ("shikshak-Sahayak", "Shikshak Sahayak", "Digital ecosystem and educational app for Bihar Board educators.",
-     ["EdTech", "Bharat", "App"], "#60A5FA", "✎", "edtech"),
+     ["LangGraph", "Agents", "CRAG"], "#60A5FA", "⬡", "agents"),
 ]
 
 
