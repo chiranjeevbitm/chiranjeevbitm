@@ -25,7 +25,7 @@
 
 I build **production GenAI for enterprises** — retrieval pipelines that stay grounded, multi-agent systems that hand work to each other cleanly, and the MCP plumbing that lets agents use real tools. At **Deloitte** I lead a **GenAI Centre of Excellence**, turning incubator ideas into systems that cut real hours out of real workflows.
 
-Outside work I co-founded **Arogya Sahayak** (clinic digitisation for rural and semi-urban Bihar) and I'm building **[Reel Studio](https://github.com/chiranjeevbitm/reel-studio)**, an open-source pipeline that turns a short brief into a finished vertical explainer reel.
+Outside work I co-founded **Arogya Sahayak** (clinic and hospital digitisation for Bihar). Its **[Arogya Rx](https://github.com/chiranjeevbitm/arogya-rx-demo)** runs in a Muzaffarpur clinic, and the **ITM Hospital HMS** I built went into production at I.T. Memorial Hospital in December 2026. I'm now taking an ABDM (Ayushman Bharat Digital Mission) integration gateway through Sandbox testing with **Arogya AI Pulse**, and I publish the Claude skills I build along the way, such as **[work-graph](https://github.com/chiranjeevbitm/work-graph-skill)**.
 
 <details>
 <summary><b>Experience</b> &nbsp;<sub>click to expand</sub></summary>
@@ -81,12 +81,12 @@ Outside work I co-founded **Arogya Sahayak** (clinic digitisation for rural and 
 </picture>
 
 <p align="center">
-  <a href="https://github.com/chiranjeevbitm/reel-studio"><img src="assets/cards/reel-studio.svg" width="49%" alt="Reel Studio — brief in, finished 9:16 explainer reel out" /></a>
+  <a href="https://github.com/chiranjeevbitm/work-graph-skill"><img src="assets/cards/work-graph-skill.svg" width="49%" alt="Work Graph — self-updating Markdown memory graph of everything built with Claude" /></a>
+  <a href="https://github.com/chiranjeevbitm/itm-hms-demo"><img src="assets/cards/itm-hms-demo.svg" width="49%" alt="ITM Hospital HMS — hospital management system in production in Muzaffarpur" /></a>
+  <a href="https://github.com/chiranjeevbitm/arogya-rx-demo"><img src="assets/cards/arogya-rx-demo.svg" width="49%" alt="Arogya Rx — 30-second bilingual prescriptions for clinics" /></a>
+  <a href="https://github.com/chiranjeevbitm/interior-walkthrough-skill"><img src="assets/cards/interior-walkthrough-skill.svg" width="49%" alt="Interior Walkthrough — phone video in, interior design pack out" /></a>
   <a href="https://github.com/chiranjeevbitm/multimodal_crag"><img src="assets/cards/multimodal_crag.svg" width="49%" alt="Multimodal CRAG — corrective RAG over PDFs, images and text" /></a>
   <a href="https://github.com/chiranjeevbitm/multi_agentic_chatbot_cRAG"><img src="assets/cards/multi_agentic_chatbot_crag.svg" width="49%" alt="Multi-agent cRAG chatbot — LangGraph-orchestrated" /></a>
-  <a href="https://github.com/chiranjeevbitm/Leadership-Insight-Agent"><img src="assets/cards/leadership-insight-agent.svg" width="49%" alt="Leadership Insight Agent — RAG over Apple's corporate strategy" /></a>
-  <a href="https://github.com/chiranjeevbitm/medguardian"><img src="assets/cards/medguardian.svg" width="49%" alt="MedGuardian — emergency response platform for physicians in India" /></a>
-  <a href="https://github.com/chiranjeevbitm/shikshak-Sahayak"><img src="assets/cards/shikshak-sahayak.svg" width="49%" alt="Shikshak Sahayak — educational app for Bihar Board educators" /></a>
 </p>
 
 <br/>
