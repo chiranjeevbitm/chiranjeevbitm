@@ -8,6 +8,10 @@ CARDS = [
      ["Claude skill", "Knowledge graph", "MIT"], CYAN, "◎", "open source"),
     ("itm-hms-demo", "ITM Hospital HMS", "Hospital management system in production at I.T. Memorial Hospital, Muzaffarpur.",
      ["React", "FastAPI", "Azure"], GREEN, "✚", "health · live"),
+    ("product-demo-video-skill", "Product Demo Video", "App screenshots in, a motion-designed sales demo video out: landscape cuts plus a 9:16 Reel.",
+     ["Claude skill", "Remotion", "Video"], AMBER, "▶", "open source"),
+    ("slm-research", "SLM Research", "NVIDIA's small-language-model paper as a 3D route map, every claim linked to its paragraph.",
+     ["Three.js", "pdf.js", "Agentic AI"], TEAL, "◈", "research", "open page"),
     ("arogya-rx-demo", "Arogya Rx", "30-second bilingual prescriptions on the doctor's own letterhead, live in a Bihar clinic.",
      ["Hindi + English", "Voice-to-Rx", "React"], AMBER, "℞", "health · live"),
     ("interior-walkthrough-skill", "Interior Walkthrough", "Phone video of a bare flat in, furnished room-by-room interior design pack out.",
@@ -19,7 +23,7 @@ CARDS = [
 ]
 
 
-def card(slug, title, desc, tags, col, glyph, kicker, idx):
+def card(slug, title, desc, tags, col, glyph, kicker, idx, cta="view repo"):
     W, H = 590, 262
     gid = f"c{idx}"
     defs = (
@@ -71,7 +75,7 @@ def card(slug, title, desc, tags, col, glyph, kicker, idx):
                    f'<text x="{f(tx + w/2)}" y="{ty+18}" text-anchor="middle" font-family="{MONO}" font-size="13" fill="{TEXT}">{esc(t)}</text>')
         tx += w + 8
     # arrow cta
-    out.append(f'<g transform="translate({W-34},44)"><text x="0" y="0" text-anchor="end" font-family="{MONO}" font-size="13.5" fill="{col}">view repo</text>'
+    out.append(f'<g transform="translate({W-34},44)"><text x="0" y="0" text-anchor="end" font-family="{MONO}" font-size="13.5" fill="{col}">{cta}</text>'
                f'<text x="14" y="0" text-anchor="middle" font-family="{SANS}" font-size="15" fill="{col}">→<animateTransform attributeName="transform" type="translate" values="0 0;5 0;0 0" dur="1.4s" repeatCount="indefinite"/></text></g>')
     out.append("</svg>")
     return "\n".join(out)
@@ -120,7 +124,7 @@ if __name__ == "__main__":
     d = sys.argv[1]
     os.makedirs(f"{d}/cards", exist_ok=True)
     for i, c in enumerate(CARDS):
-        open(f"{d}/cards/{c[0].lower()}.svg", "w").write(card(*c, i))
+        open(f"{d}/cards/{c[0].lower()}.svg", "w").write(card(*c[:7], i, *c[7:]))
     hdrs = [
         ("01", "About", "whoami, but longer", CYAN, "about"),
         ("02", "How I build", "the pattern behind most of my work", TEAL, "build"),
